@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="EmoPref-12K, a dataset of 12,000 human-annotated video preference pairs for fine-grained emotion alignment.">
+  <title>EmoPref-12K · Video preference dataset</title>
+  <link rel="stylesheet" href="assets/project.css">
+  <script src="assets/player.js" defer></script>
+</head>
+<body id="top">
+  <header class="topbar"><div class="wrap navline">
+    <a href="#top" class="brand"><span class="mark" aria-hidden="true"></span>EmoPref-12K</a>
+    <nav aria-label="Project navigation"><a href="#film">Film</a><a href="#preferences">Preference pairs</a><a href="#figures">Figures</a><a href="#generation">Generation</a></nav>
+  </div></header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="project-name">
+      <div><h1 id="project-name">EmoPref-12K</h1>
+        <p class="paper-title">Evaluating and Improving Emotion Alignment in Human-Centric Video Generation via Human Preferences</p>
+        <p class="intro">Two generated videos share an emotion target. Annotators compare the facial expressions across the full clips and judge which video better matches the requested emotion, intensity, and trajectory.</p>
+        <div class="hero-actions"><a class="action primary" href="#film"><span aria-hidden="true" class="tri"></span>Watch the film</a><a class="action" href="#access">Dataset access</a></div>
+      </div>
+      <a class="teaser" href="assets/figures/teaser.png" aria-label="Open the full-resolution paper teaser"><img src="assets/figures/teaser.png" alt="Paper teaser showing human-annotated video pairs and a preference for a gradually intensifying expression of surprise"></a>
+    </section>
+    <dl class="stats" aria-label="Dataset at a glance">
+      <div><dt>12,000</dt><dd>Human-annotated pairs</dd></div><div><dt>6.3k</dt><dd>Generation prompts</dd></div><div><dt>9</dt><dd>Emotion categories</dd></div><div><dt>5</dt><dd>Temporal trajectories</dd></div>
+    </dl>
+    <section id="film" class="content split">
+      <div class="copy"><h2>Supplementary video</h2><p>The paper’s short film introduces the emotion attributes, shows how people compare two performances, and presents generation results.</p><p><a href="assets/supplementary/emopref-12k.mp4">Open the film · 1 min 23 s</a></p></div>
+      <video class="film" controls playsinline preload="metadata" poster="assets/supplementary/poster.jpg" src="assets/supplementary/emopref-12k.mp4" aria-label="EmoPref-12K supplementary video"></video>
+    </section>
+    <section id="preferences" class="content">
+      <h2>Human preference examples</h2><p class="section-lede">Each clip plays both candidates side by side. The label under each pair gives the human preference for the shared target.</p>
+      <div class="clip-grid">
+        <article class="clip">
+          <a class="thumb" href="assets/preference-examples/steady-anxiety.mp4" data-clip aria-label="Play steady anxiety"><img loading="lazy" src="assets/preference-examples/steady-anxiety.jpg" alt="Steady anxiety, paired video preview"><span class="play" aria-hidden="true"><span class="tri"></span></span></a>
+          <h3>Steady anxiety</h3>
+          <p class="prompt">The person maintains moderate anxiety throughout.</p>
+          <p class="choice">Human preference · Video B</p>
+        </article>
+        <article class="clip">
+          <a class="thumb" href="assets/preference-examples/anger-to-fear.mp4" data-clip aria-label="Play anger to fear"><img loading="lazy" src="assets/preference-examples/anger-to-fear.jpg" alt="Anger to fear, paired video preview"><span class="play" aria-hidden="true"><span class="tri"></span></span></a>
+          <h3>Anger to fear</h3>
+          <p class="prompt">The person shifts from moderate anger to moderate fear.</p>
+          <p class="choice">Human preference · Video A</p>
+        </article>
+        <article class="clip">
+          <a class="thumb" href="assets/preference-examples/onset-sadness.mp4" data-clip aria-label="Play onset of sadness"><img loading="lazy" src="assets/preference-examples/onset-sadness.jpg" alt="Onset of sadness, paired video preview"><span class="play" aria-hidden="true"><span class="tri"></span></span></a>
+          <h3>Onset of sadness</h3>
+          <p class="prompt">The person starts neutral, then develops moderate sadness.</p>
+          <p class="choice">Human preference · Video A</p>
+        </article>
+      </div>
+    </section>
+    <section id="figures" class="content">
+      <h2>Dataset statistics</h2>
+      <p class="section-lede">The targets cover nine emotion categories, three levels of intensity, and five ways an expression can change over time.</p>
+      <figure class="figure-stack chart"><a href="assets/figures/emotion-attributes.png"><img loading="lazy" src="assets/figures/emotion-attributes.png" alt="The paper’s examples of emotion categories, intensity, and five temporal trajectories"></a></figure>
+      <div class="secondary-chart"><div class="copy"><h3>Human preferences</h3><p>Annotators preferred video A in 30.6% of pairs and video B in 29.4%. In 40.0% of pairs, neither video was clearly preferred for the target.</p><p><a href="assets/figures/dataset-distributions.pdf">View all four distributions (PDF)</a></p></div>
+        <figure class="chart"><a href="assets/figures/human-preferences.png"><img loading="lazy" src="assets/figures/human-preferences.png" alt="Preference labels with shares of 30.6%, 29.4%, and 40.0%"></a></figure></div>
+    </section>
+    <section id="construction" class="content split method">
+      <div class="copy"><h2>Data construction and annotation</h2><ol><li>Build target descriptions from emotion attributes and expand them into generation prompts.</li><li>Generate candidate videos and screen for visual quality and face visibility.</li><li>Pair videos from the same generator under a shared emotion description.</li><li>Collect independent judgments and send disagreements for a third review.</li></ol></div>
+      <figure class="chart"><a href="assets/figures/annotation-pipeline.png"><img loading="lazy" src="assets/figures/annotation-pipeline.png" alt="The paper’s pipeline diagram for prompt synthesis, generation, pairing, and human annotation"></a></figure>
+    </section>
+    <section id="generation" class="content">
+      <h2>Generation before and after post-training</h2><p class="section-lede">These paired clips from the paper show how a generator responds to the same emotion target before and after reward-guided post-training. The pre-trained output is on the left and the post-trained output is on the right.</p>
+      <div class="clip-grid">
+        <article class="clip">
+          <a class="thumb" href="assets/generation-examples/onset-surprise.mp4" data-clip aria-label="Play onset of surprise"><img loading="lazy" src="assets/generation-examples/onset-surprise.jpg" alt="Onset of surprise, paired video preview"><span class="play" aria-hidden="true"><span class="tri"></span></span></a>
+          <h3>Onset of surprise</h3>
+          <p class="prompt">The person starts neutral and develops moderate surprise.</p>
+          
+        </article>
+        <article class="clip">
+          <a class="thumb" href="assets/generation-examples/increasing-happiness.mp4" data-clip aria-label="Play increasing happiness"><img loading="lazy" src="assets/generation-examples/increasing-happiness.jpg" alt="Increasing happiness, paired video preview"><span class="play" aria-hidden="true"><span class="tri"></span></span></a>
+          <h3>Increasing happiness</h3>
+          <p class="prompt">The person’s happiness gradually increases from mild to strong.</p>
+          
+        </article>
+        <article class="clip">
+          <a class="thumb" href="assets/generation-examples/happiness-to-anxiety.mp4" data-clip aria-label="Play happiness to anxiety"><img loading="lazy" src="assets/generation-examples/happiness-to-anxiety.jpg" alt="Happiness to anxiety, paired video preview"><span class="play" aria-hidden="true"><span class="tri"></span></span></a>
+          <h3>Happiness to anxiety</h3>
+          <p class="prompt">The person’s moderate happiness changes to moderate anxiety.</p>
+          
+        </article>
+      </div>
+      <details><summary>Show three more generation examples</summary><div class="clip-grid">
+        <article class="clip">
+          <a class="thumb" href="assets/generation-examples/steady-sadness.mp4" data-clip aria-label="Play steady sadness"><img loading="lazy" src="assets/generation-examples/steady-sadness.jpg" alt="Steady sadness, paired video preview"><span class="play" aria-hidden="true"><span class="tri"></span></span></a>
+          <h3>Steady sadness</h3>
+          <p class="prompt">The person maintains moderate sadness.</p>
+          
+        </article>
+        <article class="clip">
+          <a class="thumb" href="assets/generation-examples/decreasing-surprise.mp4" data-clip aria-label="Play decreasing surprise"><img loading="lazy" src="assets/generation-examples/decreasing-surprise.jpg" alt="Decreasing surprise, paired video preview"><span class="play" aria-hidden="true"><span class="tri"></span></span></a>
+          <h3>Decreasing surprise</h3>
+          <p class="prompt">The person’s surprise gradually decreases from strong to mild.</p>
+          
+        </article>
+        <article class="clip">
+          <a class="thumb" href="assets/generation-examples/surprise-to-happiness.mp4" data-clip aria-label="Play surprise to happiness"><img loading="lazy" src="assets/generation-examples/surprise-to-happiness.jpg" alt="Surprise to happiness, paired video preview"><span class="play" aria-hidden="true"><span class="tri"></span></span></a>
+          <h3>Surprise to happiness</h3>
+          <p class="prompt">The person’s moderate surprise changes to moderate happiness.</p>
+          
+        </article>
+      </div></details>
+    </section>
+    <section id="access" class="content access"><h2>Dataset access</h2><div><p><strong>Applications are in preparation.</strong></p><p>Applications will open here when the data are ready. Download access will be granted to approved applicants.</p></div></section>
+  </main>
+  <footer class="wrap"><span>EmoPref-12K</span><a href="#top">Back to top ↑</a></footer>
+  <dialog id="clip-player" aria-labelledby="clip-title"><header><h3 id="clip-title"></h3><button type="button" id="close-player">Close</button></header><video controls playsinline preload="none" aria-labelledby="clip-title"></video><p id="clip-prompt"></p><p class="choice" id="clip-choice"></p></dialog>
+</body>
+</html>
