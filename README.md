@@ -4,7 +4,7 @@
 
 <p align="center"><sup>1</sup>University of Science and Technology of China &nbsp; <sup>2</sup>Shanghai Innovation Institute &nbsp; <sup>3</sup>Fudan University</p>
 
-<p align="center"><strong>arXiv</strong> · Link forthcoming</p>
+<p align="center"><img src="assets/arxiv-pending.svg" alt="arXiv paper link pending"></p>
 
 **EmoPref-12K** contains **12,000 human-annotated video pairs** across **6.3k unique generation prompts**. For each pair, annotators watch two generated videos and judge which one better matches the requested facial expression over time, or mark a tie.
 
@@ -154,8 +154,10 @@ https://github.com/user-attachments/assets/0e76beb3-a775-4b2a-95c4-83c738380fd8
 
 ## 🔑 Download
 
-**Applications are in preparation.** Once applications open, you can request access to EmoPref-12K in three steps.
+**Applications are in preparation.** The request form will appear here when the dataset is ready.
 
-1. **Submit a request.** Complete the application form that will appear here.
-2. **Wait for review.** The dataset team will review your request.
-3. **Download the dataset.** Approved applicants will receive instructions for accessing the files.
+1. **Request access.** Enter your name, affiliation, and work email, describe how you plan to use the dataset, and confirm the terms of use.
+2. **Check your email.** We review each request and send a download link to the work email of approved applicants. Check your spam folder if needed.
+3. **Download the files.** Open the link in the approval email and follow the download instructions.
+
+The authors will release their dataset materials under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). Third-party materials retain their applicable terms.

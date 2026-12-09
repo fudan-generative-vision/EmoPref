@@ -133,7 +133,8 @@ nav a:hover,.brand:hover {
 .affiliations, .intro, .film-section p { color: var(--muted); }
 .affiliations { font-size: 14px; }
 .intro { margin: 22px auto 0; max-width: 78ch; }
-.paper-status { margin-top: 12px; font-size: 14px; color: var(--muted); }
+.paper-status { margin-top: 12px; }
+.paper-status img { margin: 0 auto; }
 .film-section { max-width: 960px; margin: 0 auto 32px; }
 .section-icon { font-size: .75em; }
 .film-section h2 { margin-bottom: 14px; }
