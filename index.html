@@ -11,33 +11,39 @@
 <body id="top">
   <header class="topbar"><div class="wrap navline">
     <a href="#top" class="brand"><span class="mark" aria-hidden="true"></span>EmoPref-12K</a>
-    <nav aria-label="Project navigation"><a href="#film">Film</a><a href="#preferences">Preference pairs</a><a href="#figures">Figures</a><a href="#generation">Generation</a></nav>
+    <nav aria-label="Project navigation"><a href="#film">Overview video</a><a href="#preferences">Preference pairs</a><a href="#figures">Figures</a><a href="#generation">Generation</a></nav>
   </div></header>
   <main class="wrap">
     <section class="hero" aria-labelledby="project-name">
       <h1 id="project-name">Evaluating and Improving Emotion Alignment in Human-Centric Video Generation via Human Preferences</h1>
       <p class="authors">Haoyuan Xia<sup>1,2</sup> · Hui Li<sup>3</sup> · Chunyu Li<sup>3</sup> · Chaoyang Zhang<sup>3</sup> · Hongyan Xiang<sup>1</sup><br>Baoyou Chen<sup>3</sup> · Dong Liu<sup>1</sup> · Siyu Zhu<sup>2,3</sup></p>
       <p class="affiliations"><sup>1</sup>University of Science and Technology of China &nbsp; <sup>2</sup>Shanghai Innovation Institute &nbsp; <sup>3</sup>Fudan University</p>
-      <p class="intro">A prompt can ask someone to look surprised, to become more surprised, or to move from surprise to happiness. Each describes a different facial performance. <strong>EmoPref-12K</strong> records which of two generated videos people prefer for a shared emotion description. It contains <strong>12,000 human-annotated video pairs</strong> across <strong>6.3k unique generation prompts</strong>.</p>
-      <div class="hero-actions"><a class="action primary" href="#film"><span aria-hidden="true" class="tri"></span>Watch the film</a><a class="action" href="#access">Dataset access</a></div>
+      <p class="intro"><strong>EmoPref-12K</strong> contains <strong>12,000 human-annotated video pairs</strong> across <strong>6.3k unique generation prompts</strong>. For each pair, annotators watch two generated videos and judge which one better matches the requested facial expression over time, or mark a tie.</p>
+      <div class="hero-actions"><a class="action primary" href="#film"><span aria-hidden="true" class="tri"></span>Watch the overview</a><a class="action" href="#access">Dataset access</a></div>
     </section>
     <section id="film" class="film-section" aria-labelledby="film-title">
-      <h2 id="film-title"><span class="section-icon" aria-hidden="true">🎬</span> Supplementary video</h2>
-      <video class="film" controls playsinline preload="metadata" poster="assets/supplementary/poster.jpg" src="assets/supplementary/emopref-12k.mp4#t=2.5" aria-label="EmoPref-12K supplementary video"></video>
+      <h2 id="film-title"><span class="section-icon" aria-hidden="true">🎬</span> Overview Video</h2>
+      <video class="film" controls playsinline preload="metadata" poster="assets/supplementary/poster.jpg" src="assets/supplementary/emopref-12k.mp4#t=2.5" aria-label="EmoPref-12K overview video"></video>
       <p>Emotion targets, human preference pairs, and generation before and after post-training.</p>
     </section>
-    <dl class="stats" aria-label="Dataset at a glance">
-      <div><dt>12,000</dt><dd>Human-annotated pairs</dd></div><div><dt>6.3k</dt><dd>Generation prompts</dd></div><div><dt>9</dt><dd>Emotion categories</dd></div><div><dt>5</dt><dd>Temporal trajectories</dd></div>
-    </dl>
     <section id="preferences" class="content">
-      <h2><span class="section-icon" aria-hidden="true">⚖️</span> Human preference examples</h2><p class="section-lede">Each clip plays both candidates side by side. The label under each pair gives the human preference for the shared target.</p>
-      <div class="clip-grid">
+      <h2><span class="section-icon" aria-hidden="true">⚖️</span> Human preference examples</h2><p class="section-lede">Within each example, Video A plays on the left and Video B on the right. A tie means the annotators had no clear preference for either video given the target.</p>
+      <div class="clip-grid preference-grid">
         <article class="clip">
           <a class="thumb" href="assets/preference-examples/steady-anxiety.mp4" data-clip aria-label="Play steady anxiety"><img loading="lazy" src="assets/preference-examples/steady-anxiety.jpg" alt="Steady anxiety, paired video preview"><span class="play" aria-hidden="true"><span class="tri"></span></span></a>
           <h3>Steady anxiety</h3>
           <p class="prompt">The person maintains moderate anxiety throughout.</p>
           <p class="choice">Human preference · Video B</p>
         </article>
+        <article class="clip">
+          <a class="thumb" href="assets/preference-examples/onset-happiness-tie.mp4" data-clip aria-label="Play onset of happiness"><img loading="lazy" src="assets/preference-examples/onset-happiness-tie.jpg" alt="Onset of happiness, paired video preview"><span class="play" aria-hidden="true"><span class="tri"></span></span></a>
+          <h3>Onset of happiness</h3>
+          <p class="prompt">The person starts neutral, gradually develops strong happiness, and holds it through the end.</p>
+          <p class="choice">Human preference · Tie</p>
+        </article>
+      </div>
+      <details><summary>Show two more preference pairs</summary>
+        <div class="clip-grid preference-grid">
         <article class="clip">
           <a class="thumb" href="assets/preference-examples/anger-to-fear.mp4" data-clip aria-label="Play anger to fear"><img loading="lazy" src="assets/preference-examples/anger-to-fear.jpg" alt="Anger to fear, paired video preview"><span class="play" aria-hidden="true"><span class="tri"></span></span></a>
           <h3>Anger to fear</h3>
@@ -50,8 +56,12 @@
           <p class="prompt">The person starts neutral, then develops moderate sadness.</p>
           <p class="choice">Human preference · Video A</p>
         </article>
-      </div>
+        </div>
+      </details>
     </section>
+    <dl class="stats" aria-label="Dataset at a glance">
+      <div><dt>12,000</dt><dd>Human-annotated pairs</dd></div><div><dt>6.3k</dt><dd>Generation prompts</dd></div><div><dt>9</dt><dd>Emotion categories</dd></div><div><dt>5</dt><dd>Temporal trajectories</dd></div>
+    </dl>
     <section id="figures" class="content">
       <h2><span class="section-icon" aria-hidden="true">📊</span> Dataset statistics</h2>
       <p class="section-lede">The targets cover nine emotion categories, three levels of intensity, and five ways an expression can change over time.</p>

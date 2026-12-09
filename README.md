@@ -4,21 +4,67 @@
 
 <p align="center"><sup>1</sup>University of Science and Technology of China &nbsp; <sup>2</sup>Shanghai Innovation Institute &nbsp; <sup>3</sup>Fudan University</p>
 
-<p align="center"><a href="#supplementary-video">Video</a> · <a href="#emopref-12k">Dataset</a> · <a href="#human-preference-examples">Preference pairs</a> · <a href="#generation-before-and-after-post-training">Generation examples</a> · <a href="#dataset-access">Dataset access</a></p>
+**EmoPref-12K** contains **12,000 human-annotated video pairs** across **6.3k unique generation prompts**. For each pair, annotators watch two generated videos and judge which one better matches the requested facial expression over time, or mark a tie.
+
+<p align="center"><a href="#overview-video">Overview video</a> · <a href="#human-preference-examples">Preference pairs</a> · <a href="#emopref-12k">Dataset</a> · <a href="#generation-before-and-after-post-training">Generation examples</a> · <a href="#dataset-access">Dataset access</a></p>
 
 <a name="supplementary-video"></a>
+<a name="overview-video"></a>
 
-## 🎬 Supplementary video
+## 🎬 Overview Video
 
 https://github.com/user-attachments/assets/c307c981-5395-4792-ac95-361c157a7be2
 
 The film introduces the emotion targets, shows how people compare two performances, and ends with examples of generation before and after post-training.
 
+<a name="human-preference-examples"></a>
+
+## ⚖️ Human preference examples
+
+Within each example, Video A plays on the left and Video B on the right. A tie means the annotators had no clear preference for either video given the target.
+
+<table>
+  <tr>
+    <th width="50%">Steady anxiety</th>
+    <th width="50%">Onset of happiness</th>
+  </tr>
+  <tr>
+    <td valign="top">The person maintains moderate anxiety throughout.</td>
+    <td valign="top">The person starts neutral, gradually develops strong happiness, and holds it through the end.</td>
+  </tr>
+  <tr>
+    <td valign="top"><video src="https://github.com/user-attachments/assets/06500be4-0c20-4a75-9e47-f33aa21a4883" controls width="100%"></video></td>
+    <td valign="top"><video src="https://github.com/user-attachments/assets/10d60947-aa84-43a6-b722-1315ae330822" controls width="100%"></video></td>
+  </tr>
+  <tr>
+    <td><strong>Human preference · Video B</strong></td>
+    <td><strong>Human preference · Tie</strong></td>
+  </tr>
+</table>
+
+<details>
+<summary>Anger to fear</summary>
+
+The person shifts from moderate anger to moderate fear. **Human preference · Video A.**
+
+https://github.com/user-attachments/assets/0ed7593f-03b9-4803-bb21-f081679461a9
+
+</details>
+
+<details>
+<summary>Onset of sadness</summary>
+
+The person starts neutral, then develops moderate sadness. **Human preference · Video A.**
+
+https://github.com/user-attachments/assets/58c056d3-a39f-45e7-a772-1dfcad5987b1
+
+</details>
+
 <a name="emopref-12k"></a>
 
 ## 📖 EmoPref-12K
 
-A prompt can ask someone to look surprised, to become more surprised, or to move from surprise to happiness. Each describes a different facial performance. **EmoPref-12K** records which of two generated videos people prefer for a shared emotion description. It contains **12,000 human-annotated video pairs** across **6.3k unique generation prompts**.
+A prompt can ask someone to look surprised, to become more surprised, or to move from surprise to happiness. Each describes a different facial performance.
 
 The targets cover nine emotion categories and three intensity levels. A trajectory can ask the subject to hold an expression, develop it from neutral, increase or decrease its intensity, or change from one emotion to another. Annotators watch both videos in full to judge the expression and the order in which it changes.
 
@@ -43,36 +89,6 @@ Annotators preferred Video A in **30.6%** of pairs and Video B in **29.4%**. The
 ![Distributions of emotion categories, intensities, trajectories, and human preferences](assets/figures/dataset-distributions.png)
 
 [View the vector figure](assets/figures/dataset-distributions.pdf) · [Read the dataset description and generator breakdown](docs/dataset.md)
-
-<a name="human-preference-examples"></a>
-
-## ⚖️ Human preference examples
-
-Each clip shows Video A on the left and Video B on the right. The overall human preference is given beside the target.
-
-### Steady anxiety
-
-The person maintains moderate anxiety throughout. **Human preference · Video B.**
-
-https://github.com/user-attachments/assets/06500be4-0c20-4a75-9e47-f33aa21a4883
-
-<details>
-<summary>Anger to fear</summary>
-
-The person shifts from moderate anger to moderate fear. **Human preference · Video A.**
-
-https://github.com/user-attachments/assets/0ed7593f-03b9-4803-bb21-f081679461a9
-
-</details>
-
-<details>
-<summary>Onset of sadness</summary>
-
-The person starts neutral, then develops moderate sadness. **Human preference · Video A.**
-
-https://github.com/user-attachments/assets/58c056d3-a39f-45e7-a772-1dfcad5987b1
-
-</details>
 
 <a name="generation-before-and-after-post-training"></a>
 

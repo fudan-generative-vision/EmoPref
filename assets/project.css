@@ -259,6 +259,15 @@ h3 {
   margin-top: 27px;
 }
 
+.preference-grid {
+  grid-template-columns: repeat(2,minmax(0,1fr));
+}
+
+.preference-grid .thumb img {
+  aspect-ratio: 1104/434;
+  object-fit: contain;
+}
+
 .thumb {
   display: block;
   position: relative;
