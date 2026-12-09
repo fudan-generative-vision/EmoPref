@@ -160,4 +160,4 @@ https://github.com/user-attachments/assets/0e76beb3-a775-4b2a-95c4-83c738380fd8
 2. **Check your email.** We review each request and send a download link to the work email of approved applicants. Check your spam folder if needed.
 3. **Download the files.** Open the link in the approval email and follow the download instructions.
 
-The authors will release their dataset materials under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). Third-party materials retain their applicable terms.
+The authors will release their dataset materials under [CC BY-NC-ND 4.0](LICENSE). Third-party materials retain their applicable terms.
