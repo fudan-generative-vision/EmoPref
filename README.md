@@ -1,12 +1,14 @@
 <h1 align="center">Evaluating and Improving Emotion Alignment in Human-Centric Video Generation via Human Preferences</h1>
 
-<p align="center">Haoyuan Xia<sup>1,2</sup> · Hui Li<sup>3</sup> · Chunyu Li<sup>3</sup> · Chaoyang Zhang<sup>3</sup> · Hongyan Xiang<sup>1</sup><br>Baoyou Chen<sup>3</sup> · Dong Liu<sup>1</sup> · Siyu Zhu<sup>2,3</sup></p>
+<p align="center">Haoyuan Xia<sup>1,2</sup> · Hui Li<sup>3</sup> · Chunyu Li<sup>3</sup> · Chaoyang Zhang<sup>2</sup> · Hongyan Xiang<sup>1</sup><br>Baoyou Chen<sup>3</sup> · Dong Liu<sup>1</sup> · Siyu Zhu<sup>2,3</sup></p>
 
 <p align="center"><sup>1</sup>University of Science and Technology of China &nbsp; <sup>2</sup>Shanghai Innovation Institute &nbsp; <sup>3</sup>Fudan University</p>
 
+<p align="center"><strong>arXiv</strong> · Link forthcoming</p>
+
 **EmoPref-12K** contains **12,000 human-annotated video pairs** across **6.3k unique generation prompts**. For each pair, annotators watch two generated videos and judge which one better matches the requested facial expression over time, or mark a tie.
 
-<p align="center"><a href="#overview-video">Overview video</a> · <a href="#human-preference-examples">Preference pairs</a> · <a href="#emopref-12k">Dataset</a> · <a href="#generation-before-and-after-post-training">Generation examples</a> · <a href="#dataset-access">Dataset access</a></p>
+<p align="center"><a href="#overview-video">Overview video</a> · <a href="#human-preference-examples">Preference pairs</a> · <a href="#emopref-12k">Dataset</a> · <a href="#generation-before-and-after-post-training">Generation examples</a> · <a href="#download">Download</a></p>
 
 <a name="supplementary-video"></a>
 <a name="overview-video"></a>
@@ -88,7 +90,7 @@ Annotators preferred Video A in **30.6%** of pairs and Video B in **29.4%**. The
 
 ![Distributions of emotion categories, intensities, trajectories, and human preferences](assets/figures/dataset-distributions.png)
 
-[View the vector figure](assets/figures/dataset-distributions.pdf) · [Read the dataset description and generator breakdown](docs/dataset.md)
+[Dataset description and generator breakdown](docs/dataset.md)
 
 <a name="generation-before-and-after-post-training"></a>
 
@@ -148,7 +150,12 @@ https://github.com/user-attachments/assets/0e76beb3-a775-4b2a-95c4-83c738380fd8
 </details>
 
 <a name="dataset-access"></a>
+<a name="download"></a>
 
-## 🔑 Dataset access
+## 🔑 Download
 
-**Applications are in preparation.** Once the application form opens, approved applicants will receive download instructions. [Dataset access information](docs/access.md).
+**Applications are in preparation.** Once applications open, you can request access to EmoPref-12K in three steps.
+
+1. **Submit a request.** Complete the application form that will appear here.
+2. **Wait for review.** The dataset team will review your request.
+3. **Download the dataset.** Approved applicants will receive instructions for accessing the files.
