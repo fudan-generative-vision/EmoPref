@@ -6,13 +6,17 @@
 
 <p align="center"><a href="#supplementary-video">Video</a> · <a href="#emopref-12k">Dataset</a> · <a href="#human-preference-examples">Preference pairs</a> · <a href="#generation-before-and-after-post-training">Generation examples</a> · <a href="#dataset-access">Dataset access</a></p>
 
-## Supplementary video
+<a name="supplementary-video"></a>
+
+## 🎬 Supplementary video
 
 https://github.com/user-attachments/assets/c307c981-5395-4792-ac95-361c157a7be2
 
-The film introduces the emotion targets, shows how people compare two performances, and ends with examples of generation before and after post-training. [Download the original 1080p video](https://github.com/xhyyyyyyy/EmoPref-12K/raw/refs/heads/main/assets/supplementary/emopref-12k.mp4).
+The film introduces the emotion targets, shows how people compare two performances, and ends with examples of generation before and after post-training.
 
-## EmoPref-12K
+<a name="emopref-12k"></a>
+
+## 📖 EmoPref-12K
 
 A prompt can ask someone to look surprised, to become more surprised, or to move from surprise to happiness. Each describes a different facial performance. **EmoPref-12K** records which of two generated videos people prefer for a shared emotion description. It contains **12,000 human-annotated video pairs** across **6.3k unique generation prompts**.
 
@@ -20,7 +24,9 @@ The targets cover nine emotion categories and three intensity levels. A trajecto
 
 ![Examples of emotion categories, intensity levels, and temporal trajectories](assets/figures/emotion-attributes.png)
 
-### Data construction and annotation
+<a name="data-construction-and-annotation"></a>
+
+### 🛠️ Data construction and annotation
 
 1. Combine emotion categories, intensities, and trajectories in prompt templates. Expand the templates with Gemma-3-12B, check that the requested attributes are preserved, and remove near-duplicate prompts.
 2. Generate videos with five text-to-video models. Screen candidates for visual quality and face visibility, then pair videos from the same generator under the same emotion description.
@@ -28,7 +34,9 @@ The targets cover nine emotion categories and three intensity levels. A trajecto
 
 <p align="center"><img src="assets/figures/annotation-pipeline.png" width="560" alt="Construction of EmoPref-12K from prompt synthesis to human annotation"></p>
 
-### Dataset statistics
+<a name="dataset-statistics"></a>
+
+### 📊 Dataset statistics
 
 Annotators preferred Video A in **30.6%** of pairs and Video B in **29.4%**. They marked **40.0%** as ties when neither candidate better matched the target.
 
@@ -36,7 +44,9 @@ Annotators preferred Video A in **30.6%** of pairs and Video B in **29.4%**. The
 
 [View the vector figure](assets/figures/dataset-distributions.pdf) · [Read the dataset description and generator breakdown](docs/dataset.md)
 
-## Human preference examples
+<a name="human-preference-examples"></a>
+
+## ⚖️ Human preference examples
 
 Each clip shows Video A on the left and Video B on the right. The overall human preference is given beside the target.
 
@@ -64,7 +74,9 @@ https://github.com/user-attachments/assets/58c056d3-a39f-45e7-a772-1dfcad5987b1
 
 </details>
 
-## Generation before and after post-training
+<a name="generation-before-and-after-post-training"></a>
+
+## 🎭 Generation before and after post-training
 
 The paper uses DiffusionNFT to post-train Wan2.2-TI2V-5B with three rewards: EmoPref-RM for emotion alignment, VideoReward for video quality, and HPSv3 for visual preference. Each example shows the pre-trained generator on the left and the post-trained generator on the right for the same target.
 
@@ -119,6 +131,8 @@ https://github.com/user-attachments/assets/0e76beb3-a775-4b2a-95c4-83c738380fd8
 
 </details>
 
-## Dataset access
+<a name="dataset-access"></a>
+
+## 🔑 Dataset access
 
 **Applications are in preparation.** Once the application form opens, approved applicants will receive download instructions. [Dataset access information](docs/access.md).
