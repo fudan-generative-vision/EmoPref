@@ -154,10 +154,10 @@ https://github.com/user-attachments/assets/0e76beb3-a775-4b2a-95c4-83c738380fd8
 
 ## 🔑 Download
 
-**Applications are in preparation.** The request form will appear here when the dataset is ready.
+To request access to EmoPref-12K, follow these steps.
 
-1. **Request access.** Enter your name, affiliation, and work email, describe how you plan to use the dataset, and confirm the terms of use.
-2. **Check your email.** We review each request and send a download link to the work email of approved applicants. Check your spam folder if needed.
-3. **Download the files.** Open the link in the approval email and follow the download instructions.
+1. **Fill out the form.** Complete the [dataset access request form](https://docs.google.com/forms/d/e/1FAIpQLSe3id9PcDe8mlVGP8L7GQRAbVWwgt38RydHTETmS7BUaJGXWA/viewform) with your affiliation and intended use. Double-check your **work email address** so we can reach you.
+2. **Watch for the approval email.** We review each application. If yours is approved, we will email you a download link once the files are ready. Please check your inbox and spam folder.
+3. **Download the dataset.** Open the link in your approval email and follow the instructions on the download page.
 
-The authors will release their dataset materials under [CC BY-NC-ND 4.0](LICENSE). Third-party materials retain their applicable terms.
+**Note.** We review requests to help prevent misuse. When using materials released by the authors, please follow the [dataset license (CC BY-NC-ND 4.0)](LICENSE). Third-party materials retain their applicable terms.
