@@ -120,35 +120,23 @@ nav a:hover,.brand:hover {
 }
 
 .hero {
-  padding: 52px 0 38px;
-  display: grid;
-  grid-template-columns: 0.92fr 1.08fr;
-  align-items: center;
-  gap: clamp(24px,4.5vw,78px);
+  max-width: 960px;
+  margin-inline: auto;
+  padding: 48px 0 25px;
+  text-align: center;
 }
-
-h1 {
-  font-size: clamp(56px,6.4vw,95px);
-  letter-spacing: -.058em;
-  white-space: nowrap;
+.hero h1 {
+  font-size: clamp(33px, 4.3vw, 63px);
+  letter-spacing: -.035em;
 }
-
-.paper-title {
-  font: 500 clamp(20px,2vw,29px)/1.21 var(--serif);
-  letter-spacing: -.018em;
-  max-width: 28em;
-  margin-top: 16px;
-}
-
-.intro {
-  font-size: 16px;
-  line-height: 1.6;
-  color: var(--muted);
-  max-width: 36em;
-  margin-top: 17px;
-}
-
+.authors { margin: 22px auto 8px; }
+.affiliations, .intro, .film-section p { color: var(--muted); }
+.affiliations { font-size: 14px; }
+.intro { margin: 22px auto 0; max-width: 78ch; }
+.film-section { max-width: 960px; margin: 0 auto 32px; }
+.film-section p { margin-top: 7px; font-size: 14px; }
 .hero-actions {
+  justify-content: center;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -190,17 +178,6 @@ h1 {
   border-bottom: 4px solid transparent;
   border-left: 7px solid currentColor;
   display: inline-block;
-}
-
-.teaser {
-  background: white;
-  border: 1px solid var(--rule);
-  padding: 5px;
-}
-
-.teaser img {
-  width: 100%;
-  height: auto;
 }
 
 .stats {
@@ -486,13 +463,7 @@ dialog .choice {
     padding: 34px 0;
   }
 
-  .hero h1 {
-    font-size: clamp(49px,8vw,67px);
-  }
 
-  .paper-title {
-    font-size: 21px;
-  }
 
   .intro {
     font-size: 15px;
@@ -542,7 +513,7 @@ dialog .choice {
     display: none;
   }
 
-  .hero,.split,.secondary-chart,.access {
+  .split,.secondary-chart,.access {
     grid-template-columns: 1fr;
   }
 
@@ -551,14 +522,7 @@ dialog .choice {
     gap: 23px;
   }
 
-  .hero h1 {
-    font-size: clamp(51px,12vw,76px);
-  }
 
-  .paper-title {
-    font-size: 23px;
-    margin-top: 8px;
-  }
 
   .intro {
     margin-top: 12px;

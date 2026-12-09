@@ -15,20 +15,19 @@
   </div></header>
   <main class="wrap">
     <section class="hero" aria-labelledby="project-name">
-      <div><h1 id="project-name">EmoPref-12K</h1>
-        <p class="paper-title">Evaluating and Improving Emotion Alignment in Human-Centric Video Generation via Human Preferences</p>
-        <p class="intro">Two generated videos share an emotion target. Annotators compare the facial expressions across the full clips and judge which video better matches the requested emotion, intensity, and trajectory.</p>
-        <div class="hero-actions"><a class="action primary" href="#film"><span aria-hidden="true" class="tri"></span>Watch the film</a><a class="action" href="#access">Dataset access</a></div>
-      </div>
-      <a class="teaser" href="assets/figures/teaser.png" aria-label="Open the full-resolution paper teaser"><img src="assets/figures/teaser.png" alt="Paper teaser showing human-annotated video pairs and a preference for a gradually intensifying expression of surprise"></a>
+      <h1 id="project-name">Evaluating and Improving Emotion Alignment in Human-Centric Video Generation via Human Preferences</h1>
+      <p class="authors">Haoyuan Xia<sup>1,2</sup> · Hui Li<sup>3</sup> · Chunyu Li<sup>3</sup> · Chaoyang Zhang<sup>3</sup> · Hongyan Xiang<sup>1</sup><br>Baoyou Chen<sup>3</sup> · Dong Liu<sup>1</sup> · Siyu Zhu<sup>2,3</sup></p>
+      <p class="affiliations"><sup>1</sup>University of Science and Technology of China &nbsp; <sup>2</sup>Shanghai Innovation Institute &nbsp; <sup>3</sup>Fudan University</p>
+      <p class="intro">A prompt can ask someone to look surprised, to become more surprised, or to move from surprise to happiness. Each describes a different facial performance. <strong>EmoPref-12K</strong> records which of two generated videos people prefer for a shared emotion description. It contains <strong>12,000 human-annotated video pairs</strong> across <strong>6.3k unique generation prompts</strong>.</p>
+      <div class="hero-actions"><a class="action primary" href="#film"><span aria-hidden="true" class="tri"></span>Watch the film</a><a class="action" href="#access">Dataset access</a></div>
+    </section>
+    <section id="film" class="film-section" aria-label="Supplementary video">
+      <video class="film" controls playsinline preload="metadata" poster="assets/supplementary/poster.jpg" src="assets/supplementary/emopref-12k.mp4#t=2.5" aria-label="EmoPref-12K supplementary video"></video>
+      <p>Supplementary video · Emotion targets, human preference pairs, and generation before and after post-training.</p>
     </section>
     <dl class="stats" aria-label="Dataset at a glance">
       <div><dt>12,000</dt><dd>Human-annotated pairs</dd></div><div><dt>6.3k</dt><dd>Generation prompts</dd></div><div><dt>9</dt><dd>Emotion categories</dd></div><div><dt>5</dt><dd>Temporal trajectories</dd></div>
     </dl>
-    <section id="film" class="content split">
-      <div class="copy"><h2>Supplementary video</h2><p>The paper’s short film introduces the emotion attributes, shows how people compare two performances, and presents generation results.</p><p><a href="assets/supplementary/emopref-12k.mp4">Open the film · 1 min 23 s</a></p></div>
-      <video class="film" controls playsinline preload="metadata" poster="assets/supplementary/poster.jpg" src="assets/supplementary/emopref-12k.mp4" aria-label="EmoPref-12K supplementary video"></video>
-    </section>
     <section id="preferences" class="content">
       <h2>Human preference examples</h2><p class="section-lede">Each clip plays both candidates side by side. The label under each pair gives the human preference for the shared target.</p>
       <div class="clip-grid">
@@ -60,11 +59,11 @@
         <figure class="chart"><a href="assets/figures/human-preferences.png"><img loading="lazy" src="assets/figures/human-preferences.png" alt="Preference labels with shares of 30.6%, 29.4%, and 40.0%"></a></figure></div>
     </section>
     <section id="construction" class="content split method">
-      <div class="copy"><h2>Data construction and annotation</h2><ol><li>Build target descriptions from emotion attributes and expand them into generation prompts.</li><li>Generate candidate videos and screen for visual quality and face visibility.</li><li>Pair videos from the same generator under a shared emotion description.</li><li>Collect independent judgments and send disagreements for a third review.</li></ol></div>
+      <div class="copy"><h2>Data construction and annotation</h2><ol><li>Combine emotion categories, intensities, and trajectories in prompt templates. Expand the templates with Gemma-3-12B, check that the requested attributes are preserved, and remove near-duplicate prompts.</li><li>Generate videos with five text-to-video models. Screen candidates for visual quality and face visibility, then pair videos from the same generator under the same emotion description.</li><li>Have two annotators independently watch each complete pair and choose A, B, or a tie. If they disagree, a third annotator reviews the pair independently. Retain pairs with at least two matching judgments.</li></ol></div>
       <figure class="chart"><a href="assets/figures/annotation-pipeline.png"><img loading="lazy" src="assets/figures/annotation-pipeline.png" alt="The paper’s pipeline diagram for prompt synthesis, generation, pairing, and human annotation"></a></figure>
     </section>
     <section id="generation" class="content">
-      <h2>Generation before and after post-training</h2><p class="section-lede">These paired clips from the paper show how a generator responds to the same emotion target before and after reward-guided post-training. The pre-trained output is on the left and the post-trained output is on the right.</p>
+      <h2>Generation before and after post-training</h2><p class="section-lede">The paper uses DiffusionNFT to post-train Wan2.2-TI2V-5B with three rewards: EmoPref-RM for emotion alignment, VideoReward for video quality, and HPSv3 for visual preference. Each example shows the pre-trained generator on the left and the post-trained generator on the right for the same target.</p>
       <div class="clip-grid">
         <article class="clip">
           <a class="thumb" href="assets/generation-examples/onset-surprise.mp4" data-clip aria-label="Play onset of surprise"><img loading="lazy" src="assets/generation-examples/onset-surprise.jpg" alt="Onset of surprise, paired video preview"><span class="play" aria-hidden="true"><span class="tri"></span></span></a>
