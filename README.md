@@ -6,8 +6,6 @@
 
 <p align="center"><a href="https://arxiv.org/abs/2612.16259"><img src="assets/arxiv.svg" alt="arXiv 2612.16259"></a></p>
 
-**EmoPref-12K** contains **12,000 human-annotated video pairs** across **6.3k unique generation prompts**. For each pair, annotators watch two generated videos and judge which one better matches the requested facial expression over time, or mark a tie.
-
 <p align="center"><a href="#overview-video">Overview video</a> · <a href="#human-preference-examples">Preference pairs</a> · <a href="#emopref-12k">Dataset</a> · <a href="#generation-before-and-after-post-training">Generation examples</a> · <a href="#download">Download</a></p>
 
 <a name="supplementary-video"></a>
@@ -65,6 +63,8 @@ https://github.com/user-attachments/assets/58c056d3-a39f-45e7-a772-1dfcad5987b1
 <a name="emopref-12k"></a>
 
 ## 📖 EmoPref-12K
+
+**EmoPref-12K** contains **12,000 human-annotated video pairs** across **6.3k unique generation prompts**. For each pair, annotators watch two generated videos and judge which one better matches the requested facial expression over time, or mark a tie.
 
 A prompt can ask someone to look surprised, to become more surprised, or to move from surprise to happiness. Each describes a different facial performance.
 
