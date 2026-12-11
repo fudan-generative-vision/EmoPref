@@ -4,7 +4,7 @@
 
 <p align="center"><sup>1</sup>University of Science and Technology of China &nbsp; <sup>2</sup>Shanghai Innovation Institute &nbsp; <sup>3</sup>Fudan University</p>
 
-<p align="center"><img src="assets/arxiv-pending.svg" alt="arXiv paper link pending"></p>
+<p align="center"><a href="https://arxiv.org/abs/2612.16259"><img src="assets/arxiv.svg" alt="arXiv 2612.16259"></a></p>
 
 **EmoPref-12K** contains **12,000 human-annotated video pairs** across **6.3k unique generation prompts**. For each pair, annotators watch two generated videos and judge which one better matches the requested facial expression over time, or mark a tie.
 
